@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ac-voice-chat"
+version = "0.1.0"
+description = "Push-to-talk speech-to-text chat injector for Assetto Corsa."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "TalkyTalkBot contributors" }]
+dependencies = [
+  "faster-whisper>=1.2.1",
+  "sounddevice>=0.5.5",
+  "numpy>=2.4.1",
+  "pynput>=1.8.1",
+]
+
+[project.scripts]
+ac-voice-chat = "ac_voice_chat.main:cli"
+ac-voice-chat-ui = "ac_voice_chat.ui:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ac_voice_chat"]
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I"]

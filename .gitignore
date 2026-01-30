@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+.dist-info/
+
+# Environments
+.venv/
+venv/
+.env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App
+config.toml
+models/
+logs/

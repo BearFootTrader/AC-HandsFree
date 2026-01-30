@@ -1,0 +1,56 @@
+# Copy this file to config.toml and adjust for your setup.
+
+[app]
+log_level = "INFO"
+# Only send chat when this text is in the active window title.
+only_when_window_title_contains = "Assetto Corsa"
+# Prevent rapid re-triggering if you bump the hotkey.
+cooldown_ms = 500
+
+[hotkey]
+# "hold" (push-to-talk) or "toggle" (press to start/stop)
+mode = "hold"
+# Single key recommended. Map wheel/controller buttons to a keyboard key via driver/CM.
+key = "F9"
+
+[recording]
+sample_rate = 16000
+channels = 1
+# Leave blank to use system default input device. Can be index or device name.
+device = ""
+# Hard stop in seconds to prevent accidental long recordings.
+max_seconds = 8
+# Minimum length required to run transcription.
+min_seconds = 0.3
+
+[stt]
+# Whisper model size: tiny, base, small, medium, large-v3, etc.
+model_size = "small"
+# "cpu" or "cuda".
+device = "cpu"
+# For CPU: int8 or int8_float16 are typical.
+compute_type = "int8"
+# Leave empty for auto-detect.
+language = ""
+beam_size = 5
+vad_filter = true
+
+[chat]
+# Key that opens chat in Assetto Corsa (set this to your in-game binding).
+# Leave blank to skip pressing a key (use focus_click instead).
+open_chat_key = "t"
+# Key that sends chat (usually Enter).
+send_key = "enter"
+open_delay_ms = 60
+type_delay_ms = 1
+# Delay between paste/type and pressing send.
+send_delay_ms = 80
+# Use clipboard paste instead of per-character input.
+use_clipboard_paste = false
+# Optional: click a fixed screen position to focus the chat input first.
+focus_click = false
+# Absolute screen coordinates (pixels). Use only if focus_click is true.
+focus_x = 0
+focus_y = 0
+# Put the mouse back where it was after clicking.
+restore_mouse_position = true
